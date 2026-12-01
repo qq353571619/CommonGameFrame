@@ -1,0 +1,9 @@
+{
+  "name": "com.common.frame.audio",
+  "version": "1.0.0",
+  "displayName": "Common Frame Audio",
+  "description": "Asynchronous audio loading, channel control, 2D/3D playback and source pooling.",
+  "unity": "6000.0",
+  "dependencies": { "com.common.frame.core": "1.0.0", "com.common.frame.resources": "1.0.0" },
+  "author": { "name": "CommonGameFrame" }
+}

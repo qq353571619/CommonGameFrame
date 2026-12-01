@@ -1,0 +1,9 @@
+{
+  "name": "com.common.frame.editor",
+  "version": "1.0.0",
+  "displayName": "Common Frame Editor Tools",
+  "description": "Module catalog tooling, validation and versioned multi-platform player builds.",
+  "unity": "6000.0",
+  "dependencies": { "com.common.frame.core": "1.0.0", "com.common.frame.resources": "1.0.0", "com.unity.test-framework": "1.4.6" },
+  "author": { "name": "CommonGameFrame" }
+}

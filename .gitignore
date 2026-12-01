@@ -1,0 +1,58 @@
+# Local validation copies
+.validation/
+artifacts/
+
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Pp]rofilerCaptures/
+[Bb]uild/
+[Bb]uilds/
+[Rr]elease/
+ServerData/
+*.log
+
+# Generated project files
+.vs/
+.idea/
+.gradle/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets and local credentials
+.env
+.env.*
+*.keystore
+*.p12
+*.jks
+*.mobileprovision
+*.cer
+*.pem
+
+# Performance captures are opt-in artifacts
+*.data
+*.snap
+*.utrace
+
+# The package suffix is not a performance capture extension.
+!GameClient/Packages/com.common.frame.data/
+!GameClient/Packages/com.common.frame.data/**
+GameClient/Packages/com.common.frame.data/**/*.data

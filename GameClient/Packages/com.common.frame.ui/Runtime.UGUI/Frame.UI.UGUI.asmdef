@@ -1,0 +1,13 @@
+{
+  "name": "Frame.UI.UGUI",
+  "rootNamespace": "Frame.UI.UGUI",
+  "references": [
+    "Frame.Core",
+    "Frame.UI",
+    "Frame.Resources",
+    "UnityEngine.UI",
+    "Unity.InputSystem"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

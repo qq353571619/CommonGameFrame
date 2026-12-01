@@ -1,0 +1,9 @@
+{
+  "name": "com.common.frame.gameplay",
+  "version": "1.0.0",
+  "displayName": "Common Frame Gameplay",
+  "description": "Generic game flow, inventory, economy and save-ready gameplay contracts.",
+  "unity": "6000.0",
+  "dependencies": { "com.common.frame.core": "1.0.0" },
+  "author": { "name": "CommonGameFrame" }
+}

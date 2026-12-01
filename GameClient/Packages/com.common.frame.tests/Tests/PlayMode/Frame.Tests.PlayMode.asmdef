@@ -1,0 +1,22 @@
+{
+  "name": "Frame.Tests.PlayMode",
+  "rootNamespace": "Frame.Tests",
+  "references": [
+    "Frame.Core",
+    "Frame.Resources",
+    "Frame.Scenes",
+    "Frame.UI",
+    "Frame.Audio",
+    "Frame.Input",
+    "Frame.Data",
+    "Frame.Net",
+    "Frame.Localization",
+    "Frame.Gameplay",
+    "Frame.Rendering",
+    "Frame.Performance",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

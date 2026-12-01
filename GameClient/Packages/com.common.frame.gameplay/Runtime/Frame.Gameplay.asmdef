@@ -1,0 +1,7 @@
+{
+  "name": "Frame.Gameplay",
+  "rootNamespace": "Frame.Gameplay",
+  "references": ["Frame.Core"],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

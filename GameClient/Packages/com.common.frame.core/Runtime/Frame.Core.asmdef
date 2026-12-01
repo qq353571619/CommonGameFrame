@@ -1,0 +1,7 @@
+{
+  "name": "Frame.Core",
+  "rootNamespace": "Frame.Core",
+  "references": ["Unity.Profiling.Core"],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

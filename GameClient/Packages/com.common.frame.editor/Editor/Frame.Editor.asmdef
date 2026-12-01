@@ -1,0 +1,8 @@
+{
+  "name": "Frame.Editor",
+  "rootNamespace": "Frame.Editor",
+  "references": ["Frame.Core", "Frame.Resources", "Frame.Resources.Editor", "UnityEditor.TestRunner"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

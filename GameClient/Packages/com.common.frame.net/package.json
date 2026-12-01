@@ -1,0 +1,9 @@
+{
+  "name": "com.common.frame.net",
+  "version": "1.0.0",
+  "displayName": "Common Frame Net",
+  "description": "Production-oriented TCP, UDP and WebSocket transports with pluggable message codecs, a built-in header and Protobuf body support.",
+  "unity": "6000.0",
+  "dependencies": { "com.common.frame.core": "1.0.0" },
+  "author": { "name": "CommonGameFrame" }
+}

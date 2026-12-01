@@ -1,0 +1,16 @@
+{
+  "name": "Frame.Resources.YooAsset.Editor",
+  "rootNamespace": "Frame.Resources.YooAsset.Editor",
+  "references": [
+    "Frame.Resources",
+    "Frame.Resources.Editor",
+    "YooAsset",
+    "YooAsset.Editor",
+    "Unity.ScriptableBuildPipeline",
+    "Unity.ScriptableBuildPipeline.Editor"
+  ],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true,
+  "defineConstraints": ["CGF_YOOASSET"],
+  "versionDefines": [{ "name": "com.tuyoogame.yooasset", "expression": "[3.0.0,4.0.0)", "define": "CGF_YOOASSET" }]
+}

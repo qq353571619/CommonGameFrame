@@ -1,0 +1,8 @@
+{
+  "name": "Frame.UI.FGUI",
+  "rootNamespace": "Frame.UI.FGUI",
+  "references": ["Frame.Core", "Frame.UI", "Frame.Resources"],
+  "optionalReferences": ["FairyGUI"],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

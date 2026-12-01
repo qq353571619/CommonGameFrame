@@ -1,0 +1,28 @@
+{
+  "name": "Frame.Tests",
+  "rootNamespace": "Frame.Tests",
+  "references": [
+    "Frame.Audio",
+    "Frame.Config",
+    "Frame.Core",
+    "Frame.Data",
+    "Frame.Editor",
+    "Frame.Gameplay",
+    "Frame.Input",
+    "Frame.Localization",
+    "Frame.Net",
+    "Frame.Performance",
+    "Frame.Rendering",
+    "Frame.Resources",
+    "Frame.Resources.Editor",
+    "Frame.Scenes",
+    "Frame.UI",
+    "Frame.UI.UGUI",
+    "Unity.InputSystem",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

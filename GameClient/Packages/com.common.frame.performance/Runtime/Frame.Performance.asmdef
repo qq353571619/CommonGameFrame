@@ -1,0 +1,7 @@
+{
+  "name": "Frame.Performance",
+  "rootNamespace": "Frame.Performance",
+  "references": ["Frame.Core", "Unity.Profiling.Core"],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

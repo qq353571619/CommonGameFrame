@@ -1,0 +1,9 @@
+{
+  "name": "com.common.frame.data",
+  "version": "1.0.0",
+  "displayName": "Common Frame Data",
+  "description": "Atomic local save storage, JSON serialization and schema migrations.",
+  "unity": "6000.0",
+  "dependencies": { "com.common.frame.core": "1.0.0" },
+  "author": { "name": "CommonGameFrame" }
+}

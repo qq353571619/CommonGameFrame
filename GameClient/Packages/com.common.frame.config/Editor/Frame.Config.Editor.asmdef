@@ -1,0 +1,8 @@
+{
+  "name": "Frame.Config.Editor",
+  "rootNamespace": "Frame.Config.Editor",
+  "references": ["Frame.Config"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

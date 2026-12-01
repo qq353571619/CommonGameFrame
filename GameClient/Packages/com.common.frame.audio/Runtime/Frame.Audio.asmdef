@@ -1,0 +1,7 @@
+{
+  "name": "Frame.Audio",
+  "rootNamespace": "Frame.Audio",
+  "references": ["Frame.Core", "Frame.Resources"],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

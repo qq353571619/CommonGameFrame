@@ -1,0 +1,9 @@
+{
+  "name": "com.common.frame.scenes",
+  "version": "1.0.0",
+  "displayName": "Common Frame Scenes",
+  "description": "Asynchronous scene loading, active scene management and additive scene groups.",
+  "unity": "6000.0",
+  "dependencies": { "com.common.frame.core": "1.0.0", "com.common.frame.resources": "1.0.0" },
+  "author": { "name": "CommonGameFrame" }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Frame.Rendering",
+  "rootNamespace": "Frame.Rendering",
+  "references": ["Frame.Core"],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

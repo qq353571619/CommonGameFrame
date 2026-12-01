@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: defb38ea1aa2cf40fe1fe65d4b20600e, type: 3}
+  m_Name: ResourceProviderConfig
+  m_EditorClassIdentifier: Frame.Resources::Frame.Resources.ResourceProviderConfig
+  Backend: 0
+  PackageName: DefaultPackage
+  _update:
+    Enabled: 0
+    VersionManifestUrl: ''
+    RemoteContentBaseUrl: ''
+    CheckOnInitialize: 0
+    MaximumConcurrency: 4
+    RetryCount: 2
+    RequestTimeoutSeconds: 60
+    MaximumManifestBytes: 2097152
+    MaximumMetadataBytes: 67108864
+    MaximumDownloadBytes: 4294967296

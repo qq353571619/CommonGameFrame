@@ -1,0 +1,20 @@
+{
+  "name": "Frame.Resources.Addressables.Tests",
+  "rootNamespace": "Frame.Resources.Addressables.Tests",
+  "references": [
+    "Frame.Resources",
+    "Frame.Resources.Addressables",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS", "CGF_ADDRESSABLES"],
+  "versionDefines": [
+    {
+      "name": "com.unity.addressables",
+      "expression": "[5.0.0,6.0.0)",
+      "define": "CGF_ADDRESSABLES"
+    }
+  ]
+}

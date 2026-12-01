@@ -1,0 +1,8 @@
+{
+  "name": "Frame.Resources.Addressables",
+  "rootNamespace": "Frame.Resources.Addressables",
+  "references": ["Frame.Core", "Frame.Resources", "Unity.Addressables", "Unity.ResourceManager"],
+  "autoReferenced": true,
+  "defineConstraints": ["CGF_ADDRESSABLES"],
+  "versionDefines": [{ "name": "com.unity.addressables", "expression": "[5.0.0,6.0.0)", "define": "CGF_ADDRESSABLES" }]
+}

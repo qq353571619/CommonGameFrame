@@ -1,0 +1,17 @@
+{
+  "name": "Game.Client",
+  "rootNamespace": "Game.Client",
+  "references": [
+    "Frame.Core",
+    "Frame.Data",
+    "Frame.Gameplay",
+    "Frame.Input",
+    "Frame.Localization",
+    "Frame.UI",
+    "Frame.UI.UGUI",
+    "Unity.InputSystem",
+    "UnityEngine.UI"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

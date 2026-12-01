@@ -1,0 +1,7 @@
+{
+  "name": "Frame.Scenes",
+  "rootNamespace": "Frame.Scenes",
+  "references": ["Frame.Core", "Frame.Resources"],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

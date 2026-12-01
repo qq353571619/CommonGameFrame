@@ -1,0 +1,9 @@
+{
+  "name": "com.common.frame.rendering",
+  "version": "1.0.0",
+  "displayName": "Common Frame Rendering",
+  "description": "Render-pipeline-neutral camera, quality and resolution services.",
+  "unity": "6000.0",
+  "dependencies": { "com.common.frame.core": "1.0.0" },
+  "author": { "name": "CommonGameFrame" }
+}

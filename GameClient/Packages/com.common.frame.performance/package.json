@@ -1,0 +1,9 @@
+{
+  "name": "com.common.frame.performance",
+  "version": "1.0.0",
+  "displayName": "Common Frame Performance",
+  "description": "Frame, CPU-memory and GC metrics, budgets, markers, overlay and JSON reports.",
+  "unity": "6000.0",
+  "dependencies": { "com.common.frame.core": "1.0.0", "com.unity.profiling.core": "1.0.3" },
+  "author": { "name": "CommonGameFrame" }
+}

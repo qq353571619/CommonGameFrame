@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7d83a4f2c9e4d1a8e5f0c3b6a9d7e21, type: 3}
+  m_Name: UIBackendConfiguration
+  m_EditorClassIdentifier: Frame.UI::Frame.UI.UIBackendConfiguration
+  Settings:
+    Backend: 0
+    BaseSortingOrder: 0
+    ReferenceResolution: {x: 1920, y: 1080}
+    MatchWidthOrHeight: 0.5
+    DefaultPanelLayer: Default
+    DefaultWidgetLayer: HUD
+    Layers:
+    - Id: Default
+      SortingOrder: 0
+      RenderMode: 0
+    - Id: World
+      SortingOrder: 50
+      RenderMode: 1
+    - Id: HUD
+      SortingOrder: 100
+      RenderMode: 0
+    - Id: Popup
+      SortingOrder: 200
+      RenderMode: 0
+    - Id: Modal
+      SortingOrder: 300
+      RenderMode: 0
+    - Id: Toast
+      SortingOrder: 400
+      RenderMode: 0

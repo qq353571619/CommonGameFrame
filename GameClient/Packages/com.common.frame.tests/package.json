@@ -1,0 +1,25 @@
+{
+  "name": "com.common.frame.tests",
+  "version": "1.0.0",
+  "displayName": "Common Frame Tests",
+  "description": "EditMode and PlayMode regression tests for the Common Frame packages.",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.common.frame.audio": "1.0.0",
+    "com.common.frame.config": "1.0.0",
+    "com.common.frame.core": "1.0.0",
+    "com.common.frame.data": "1.0.0",
+    "com.common.frame.editor": "1.0.0",
+    "com.common.frame.gameplay": "1.0.0",
+    "com.common.frame.input": "1.0.0",
+    "com.common.frame.localization": "1.0.0",
+    "com.common.frame.net": "1.0.0",
+    "com.common.frame.performance": "1.0.0",
+    "com.common.frame.rendering": "1.0.0",
+    "com.common.frame.resources": "1.0.0",
+    "com.common.frame.scenes": "1.0.0",
+    "com.common.frame.ui": "1.0.0",
+    "com.unity.test-framework": "1.4.6"
+  },
+  "author": { "name": "CommonGameFrame" }
+}

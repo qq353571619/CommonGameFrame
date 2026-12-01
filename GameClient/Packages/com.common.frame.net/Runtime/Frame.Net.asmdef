@@ -1,0 +1,7 @@
+{
+  "name": "Frame.Net",
+  "rootNamespace": "Frame.Net",
+  "references": ["Frame.Core"],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

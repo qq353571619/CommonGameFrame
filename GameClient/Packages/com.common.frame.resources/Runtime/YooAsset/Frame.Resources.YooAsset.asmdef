@@ -1,0 +1,8 @@
+{
+  "name": "Frame.Resources.YooAsset",
+  "rootNamespace": "Frame.Resources.YooAsset",
+  "references": ["Frame.Core", "Frame.Resources", "YooAsset"],
+  "autoReferenced": true,
+  "defineConstraints": ["CGF_YOOASSET"],
+  "versionDefines": [{ "name": "com.tuyoogame.yooasset", "expression": "[3.0.0,4.0.0)", "define": "CGF_YOOASSET" }]
+}

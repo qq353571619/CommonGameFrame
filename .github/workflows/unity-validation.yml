@@ -1,0 +1,167 @@
+name: Unity Validation
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      extended_builds:
+        description: Build Android and WebGL development players
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  checks: write
+  pull-requests: read
+
+# Serialize every ref in this repository because Unity license activation is not concurrency-safe.
+concurrency:
+  group: unity-license-${{ github.repository }}
+  cancel-in-progress: false
+
+env:
+  UNITY_VERSION: 6000.6.8f1
+
+jobs:
+  package-governance:
+    name: Package Governance
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate package manifests and assembly dependencies
+        run: node scripts/validate-packages.mjs
+
+  tests:
+    name: Unity Tests
+    needs: package-governance
+    runs-on: ubuntu-22.04
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        testMode: [EditMode, PlayMode]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          lfs: true
+      - uses: actions/cache@v4
+        with:
+          path: GameClient/Library
+          key: unity-library-${{ runner.os }}-${{ matrix.testMode }}-${{ hashFiles('GameClient/Assets/**', 'GameClient/Packages/**', 'GameClient/ProjectSettings/**') }}
+          restore-keys: |
+            unity-library-${{ runner.os }}-${{ matrix.testMode }}-
+            unity-library-${{ runner.os }}-
+      - uses: game-ci/unity-test-runner@v4
+        id: tests
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
+        with:
+          unityVersion: ${{ env.UNITY_VERSION }}
+          projectPath: GameClient
+          testMode: ${{ matrix.testMode }}
+          coverageEnabled: false
+          artifactsPath: artifacts/${{ matrix.testMode }}
+          githubToken: ${{ secrets.GITHUB_TOKEN }}
+          checkName: Unity ${{ matrix.testMode }} Tests
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: unity-${{ matrix.testMode }}-results
+          path: ${{ steps.tests.outputs.artifactsPath }}
+          if-no-files-found: warn
+
+  windows-builds:
+    name: Windows ${{ matrix.backend }} Development Build
+    needs: tests
+    runs-on: windows-2022
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - backend: Mono
+            buildMethod: Frame.Editor.BuildRunner.BuildWindowsMonoDevelopment
+          - backend: Il2Cpp
+            buildMethod: Frame.Editor.BuildRunner.BuildWindowsIl2CppDevelopment
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          lfs: true
+      - uses: actions/cache@v4
+        with:
+          path: GameClient/Library
+          key: unity-library-${{ runner.os }}-StandaloneWindows64-${{ matrix.backend }}-${{ hashFiles('GameClient/Assets/**', 'GameClient/Packages/**', 'GameClient/ProjectSettings/**') }}
+          restore-keys: |
+            unity-library-${{ runner.os }}-StandaloneWindows64-${{ matrix.backend }}-
+      - name: Build development player
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
+        with:
+          unityVersion: ${{ env.UNITY_VERSION }}
+          targetPlatform: StandaloneWindows64
+          projectPath: GameClient
+          buildMethod: ${{ matrix.buildMethod }}
+          versioning: None
+          allowDirtyBuild: false
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-${{ matrix.backend }}-development-build
+          path: GameClient/Builds
+          if-no-files-found: error
+
+  extended-builds:
+    name: Extended Development Builds
+    needs: windows-builds
+    if: github.event_name == 'workflow_dispatch' && inputs.extended_builds
+    runs-on: ubuntu-22.04
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - target: Android
+            method: Frame.Editor.BuildRunner.BuildAndroidDevelopment
+          - target: WebGL
+            method: Frame.Editor.BuildRunner.BuildWebGlDevelopment
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          lfs: true
+      - uses: actions/cache@v4
+        with:
+          path: GameClient/Library
+          key: unity-library-${{ runner.os }}-${{ matrix.target }}-${{ hashFiles('GameClient/Assets/**', 'GameClient/Packages/**', 'GameClient/ProjectSettings/**') }}
+          restore-keys: |
+            unity-library-${{ runner.os }}-${{ matrix.target }}-
+            unity-library-${{ runner.os }}-
+      - uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
+        with:
+          unityVersion: ${{ env.UNITY_VERSION }}
+          targetPlatform: ${{ matrix.target }}
+          projectPath: GameClient
+          buildMethod: ${{ matrix.method }}
+          versioning: None
+          allowDirtyBuild: false
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.target }}-development-build
+          path: GameClient/Builds
+          if-no-files-found: error

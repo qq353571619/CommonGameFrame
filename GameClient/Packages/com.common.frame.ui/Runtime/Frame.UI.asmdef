@@ -1,0 +1,7 @@
+{
+  "name": "Frame.UI",
+  "rootNamespace": "Frame.UI",
+  "references": ["Frame.Core", "Frame.Resources"],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

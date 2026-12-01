@@ -1,0 +1,10 @@
+{
+  "name": "com.common.frame.core",
+  "version": "1.0.0",
+  "displayName": "Common Frame Core",
+  "description": "Dependency-light kernel, module lifecycle, services, events, ticks and utilities.",
+  "unity": "6000.0",
+  "keywords": ["framework", "kernel", "modules"],
+  "dependencies": { "com.unity.profiling.core": "1.0.3" },
+  "author": { "name": "CommonGameFrame" }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Frame.Resources.Addressables.Editor",
+  "rootNamespace": "Frame.Resources.Addressables.Editor",
+  "references": ["Frame.Resources", "Frame.Resources.Editor", "Unity.Addressables", "Unity.Addressables.Editor"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true,
+  "defineConstraints": ["CGF_ADDRESSABLES"],
+  "versionDefines": [{ "name": "com.unity.addressables", "expression": "[5.0.0,6.0.0)", "define": "CGF_ADDRESSABLES" }]
+}

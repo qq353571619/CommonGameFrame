@@ -1,0 +1,7 @@
+{
+  "name": "Frame.Input",
+  "rootNamespace": "Frame.Input",
+  "references": ["Frame.Core", "Unity.InputSystem"],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

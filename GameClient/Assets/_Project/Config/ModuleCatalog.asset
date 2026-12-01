@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 750cac7ad2719ab45ab2a6f2314382de, type: 3}
+  m_Name: ModuleCatalog
+  m_EditorClassIdentifier: Frame.Core::Frame.Core.ModuleCatalog
+  Modules:
+  - Id: Game.Sample
+    TypeName: Game.Client.SampleGameModule
+    AssemblyName: Game.Client
+    InitializeOrder: 1000
+    Dependencies:
+    - Frame.Data
+    - Frame.Gameplay
+    - Frame.Input
+    - Frame.Localization
+  - Id: Frame.Audio
+    TypeName: Frame.Audio.AudioModule
+    AssemblyName: Frame.Audio
+    InitializeOrder: 30
+    Dependencies:
+    - Frame.Resources
+  - Id: Frame.Config
+    TypeName: Frame.Config.ConfigModule
+    AssemblyName: Frame.Config
+    InitializeOrder: 45
+    Dependencies:
+    - Frame.Resources
+  - Id: Frame.Data
+    TypeName: Frame.Data.DataModule
+    AssemblyName: Frame.Data
+    InitializeOrder: 50
+    Dependencies: []
+  - Id: Frame.Gameplay
+    TypeName: Frame.Gameplay.GameplayModule
+    AssemblyName: Frame.Gameplay
+    InitializeOrder: 80
+    Dependencies: []
+  - Id: Frame.Input
+    TypeName: Frame.Input.InputModule
+    AssemblyName: Frame.Input
+    InitializeOrder: 40
+    Dependencies: []
+  - Id: Frame.Localization
+    TypeName: Frame.Localization.LocalizationModule
+    AssemblyName: Frame.Localization
+    InitializeOrder: 70
+    Dependencies: []
+  - Id: Frame.Net
+    TypeName: Frame.Net.NetworkModule
+    AssemblyName: Frame.Net
+    InitializeOrder: 60
+    Dependencies: []
+  - Id: Frame.Performance
+    TypeName: Frame.Performance.PerformanceModule
+    AssemblyName: Frame.Performance
+    InitializeOrder: 100
+    Dependencies: []
+  - Id: Frame.Rendering
+    TypeName: Frame.Rendering.RenderModule
+    AssemblyName: Frame.Rendering
+    InitializeOrder: 90
+    Dependencies: []
+  - Id: Frame.Resources
+    TypeName: Frame.Resources.ResourceModule
+    AssemblyName: Frame.Resources
+    InitializeOrder: 0
+    Dependencies: []
+  - Id: Frame.Scenes
+    TypeName: Frame.Scenes.SceneModule
+    AssemblyName: Frame.Scenes
+    InitializeOrder: 10
+    Dependencies:
+    - Frame.Resources
+  - Id: Frame.UI
+    TypeName: Frame.UI.UIModule
+    AssemblyName: Frame.UI
+    InitializeOrder: 20
+    Dependencies:
+    - Frame.Resources

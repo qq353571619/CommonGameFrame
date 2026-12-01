@@ -1,0 +1,18 @@
+{
+  "name": "Game.Client.Tests",
+  "rootNamespace": "Game.Client.Tests",
+  "references": [
+    "Game.Client",
+    "Frame.Core",
+    "Frame.Data",
+    "Frame.Gameplay",
+    "Frame.Input",
+    "Frame.Localization",
+    "Unity.InputSystem",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "com.common.frame.resources",
+  "version": "1.0.0",
+  "displayName": "Common Frame Resources",
+  "description": "Provider-neutral asynchronous asset and scene handle abstractions.",
+  "unity": "6000.0",
+  "dependencies": { "com.common.frame.core": "1.0.0" },
+  "author": { "name": "CommonGameFrame" }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Frame.Localization",
+  "rootNamespace": "Frame.Localization",
+  "references": ["Frame.Core"],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

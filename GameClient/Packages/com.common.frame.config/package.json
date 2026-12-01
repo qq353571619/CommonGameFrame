@@ -1,0 +1,12 @@
+{
+  "name": "com.common.frame.config",
+  "version": "1.0.0",
+  "displayName": "Common Frame Config",
+  "description": "Production-oriented runtime configuration tables with ScriptableObject catalogs, pluggable importers and built-in Luban JSON support.",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.common.frame.core": "1.0.0",
+    "com.common.frame.resources": "1.0.0"
+  },
+  "author": { "name": "CommonGameFrame" }
+}
